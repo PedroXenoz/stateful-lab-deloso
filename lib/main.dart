@@ -29,8 +29,8 @@ class QuickCartApp extends StatelessWidget {
       title: 'QuickCart',
       theme: ThemeData(
         useMaterial3: true,
-        colorSchemeSeed: const Color(0xFF167D67),
-        scaffoldBackgroundColor: const Color(0xFFF4F7F5),
+        colorSchemeSeed: const Color(0xFF2F5BEA),
+        scaffoldBackgroundColor: const Color(0xFFF3F4FF),
       ),
       home: const CartScreen(),
     );
@@ -158,7 +158,7 @@ class _CartScreenState extends State<CartScreen> {
           'QuickCart',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: const Color(0xFF167D67),
+        backgroundColor: const Color(0xFF2F5BEA),
         foregroundColor: Colors.white,
       ),
       body: SafeArea(
@@ -174,7 +174,7 @@ class _CartScreenState extends State<CartScreen> {
                     style: TextStyle(
                       fontSize: 24,
                       fontWeight: FontWeight.bold,
-                      color: Color(0xFF204A3D),
+                      color: Color(0xFF3B2A7A),
                     ),
                   ),
                   const SizedBox(height: 5),
@@ -188,7 +188,7 @@ class _CartScreenState extends State<CartScreen> {
                   Container(
                     padding: const EdgeInsets.all(14),
                     decoration: BoxDecoration(
-                      color: const Color(0xFFDDEFE7),
+                      color: const Color(0xFFE6E0FA),
                       borderRadius: BorderRadius.circular(14),
                     ),
                     child: Column(
@@ -208,7 +208,7 @@ class _CartScreenState extends State<CartScreen> {
                           style: const TextStyle(
                             fontSize: 19,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xFF14634F),
+                            color: Color(0xFF6D3FD0),
                           ),
                         ),
                       ],
@@ -247,7 +247,7 @@ class _CartScreenState extends State<CartScreen> {
               decoration: const BoxDecoration(
                 color: Colors.white,
                 border: Border(
-                  top: BorderSide(color: Color(0xFFE0E7E3)),
+                  top: BorderSide(color: Color(0xFFD9DDF5)),
                 ),
               ),
               child: Column(
@@ -289,6 +289,9 @@ class _CartScreenState extends State<CartScreen> {
                     children: [
                       Expanded(
                         child: FilledButton.icon(
+                          style: FilledButton.styleFrom(
+                            backgroundColor: const Color(0xFF6D3FD0),
+                          ),
                           onPressed: _addItem,
                           icon: const Icon(Icons.add),
                           label: const Text('Add item'),
@@ -362,7 +365,7 @@ class CartItemTile extends StatelessWidget {
                           : TextDecoration.none,
                       color: item.gotIt
                           ? Colors.grey
-                          : const Color(0xFF263C34),
+                          : const Color(0xFF1F2A5C),
                     ),
                   ),
                   const SizedBox(height: 4),
